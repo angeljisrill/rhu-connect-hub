@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@rhu.com",
+      "password": "$2a$10$G5B/M7UUYA/DnGIsFzPt..oUVNl3XoLAKSAu4clZh3mwcCsnpi5AS",
+      "phone": "",
+      "role": "admin",
+      "created_at": "2026-04-18T07:03:22.256Z"
+    },
+    {
+      "id": 2,
+      "name": "Jisrill angel",
+      "email": "jisrill@gmail.com",
+      "password": "$2a$10$XXE1dkiwYzHuH8uP6ny.L.X2Ft.qYlVcbqpCnSvxw1/Q2sZUx/ppe",
+      "phone": "09123123455",
+      "role": "patient",
+      "created_at": "2026-04-18T07:05:50.634Z"
+    },
+    {
+      "id": 3,
+      "name": "Juan Dela Cruz",
+      "email": "juan@test.com",
+      "password": "$2a$10$YCEp9Cc.bZ1C/TO587d25eMRxT2Rn610fT3rwBDzfisZ9Nt7uOigO",
+      "phone": "0917-123-4567",
+      "role": "patient",
+      "created_at": "2026-04-18T07:10:31.580Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "fullname": "Jisrill angel",
+      "birthdate": "2007-05-05",
+      "gender": "Female",
+      "contact": "09123123124",
+      "address": "Zone 4 katipunan villanueva mis or",
+      "date": "2026-04-22",
+      "time": "10:30 AM",
+      "concern": "Vaccination",
+      "status": "approved",
+      "admin_feedback": "yawa ka",
+      "updated_time": "01:00 PM",
+      "created_at": "2026-04-18T07:07:07.969Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "appointment_id": 1,
+      "message": "Your appointment for Vaccination has been approved. Scheduled for 2026-04-22 at 01:00 PM. Admin note: yawa ka",
+      "is_read": true,
+      "created_at": "2026-04-18T07:16:25.782Z"
+    }
+  ],
+  "_counters": {
+    "users": 3,
+    "appointments": 1,
+    "notifications": 1
+  }
+}
